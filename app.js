@@ -10,13 +10,3 @@ btn.addEventListener("click",async()=>{
         console.log(err);
     }
 });
-
-// async function getQuotes(){
-//     try{
-//         let res = await fetch(url);
-//         let jsonData = await res.json();
-//         return jsonData;
-//     }catch(err){
-//         console.log(err);
-//     }
-// }
