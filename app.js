@@ -6,8 +6,6 @@ btn.addEventListener("click",async()=>{
         let res = await fetch(url);
         let jsonData = await res.json();
         para.innerText = jsonData.quote;
-        para.style.backgroundColor="rgb(89, 89, 244)";
-        para.style.color="white";
     }catch(err){
         console.log(err);
     }
